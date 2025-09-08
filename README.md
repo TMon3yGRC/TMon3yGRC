@@ -41,3 +41,10 @@ Where compliance meets hacker ingenuity, T$ thrives.
 ---
 
 ## 🎯 Operator Motto
+In compliance, there is order.
+In risk, there is truth.
+In silence, there is signal.
+
+Specialty: Governance • Risk • Compliance
+Strength: Risk Recon | Audit Ops | SIGINT
+Motto: "Risk ≠ Noise. Every Trace Leaves a Mark."
